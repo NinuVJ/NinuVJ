@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @NinuVJ
 - 👀 I’m interested in coding
-- 🌱 I’m a full stack developer
+- 🌱 I’m an angular developer
 
 
 <!---
